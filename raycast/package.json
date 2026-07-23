@@ -1,0 +1,37 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "quay",
+  "title": "Quay",
+  "description": "Apply and save Quay Dock presets without leaving your keyboard",
+  "icon": "icon.png",
+  "author": "tomshafer",
+  "license": "MIT",
+  "categories": ["Productivity", "System"],
+  "commands": [
+    {
+      "name": "apply-preset",
+      "title": "Apply Dock Preset",
+      "description": "Switch the Dock to one of your Quay presets",
+      "mode": "view"
+    },
+    {
+      "name": "save-preset",
+      "title": "Save Current Dock as Preset",
+      "description": "Snapshot the current Dock layout into a new Quay preset",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.80.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "publish": "ray publish"
+  }
+}
